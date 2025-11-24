@@ -56,7 +56,6 @@ export default function App() {
             longitude: location.longitude + 0.001,
           }}
           title="Nearby Restaurant"
-          description="Example: Olive Garden"
           pinColor="orange"
         />
       </MapView>
